@@ -13,7 +13,7 @@ Netlify lê o `netlify.toml` (comando `npm run build`, pasta `public`, funções
 Para redes que bloqueiam conexão direta, crie a variável `ICE_SERVERS` com um servidor TURN: `[{"urls":"turn:...","username":"...","credential":"..."}]`.
 
 ## Android
-`android/` foi adaptado do Golaço! e ainda não foi compilado nem testado. A assinatura usa os segredos `CESTOU_KEYSTORE_B64` e `CESTOU_KEYSTORE_PASSWORD`.
+Cada envio ao `main` gera o APK no ramo `apk`. A versão 1.0.0 abriu e jogou no emulador (Android 14). A assinatura usa os segredos `CESTOU_KEYSTORE_B64` e `CESTOU_KEYSTORE_PASSWORD`.
 
 ## Segurança para crianças
 Sem conversa livre: só frases prontas. Nomes passam por filtro de palavrões no aparelho e no servidor. Sem anúncios, compras, cadastro ou coleta de dados.
