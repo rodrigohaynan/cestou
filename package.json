@@ -1,0 +1,13 @@
+{
+  "name": "cestou",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cestou! Basquete infantil contra robô ou amigo, online e offline",
+  "scripts": {
+    "start": "node build.mjs && node server.mjs",
+    "test": "node --test test/jogo.test.mjs test/sala.test.mjs",
+    "build": "node build.mjs && npm test"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": { "@netlify/blobs": "11.1.7" }
+}
